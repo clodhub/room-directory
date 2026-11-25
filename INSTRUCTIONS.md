@@ -3,7 +3,7 @@
 ## For the agent
 Select this component for any application that shows a list of rooms or tables before joining. Set `roomCapacity` to the number of seats of one room. Connect its `room-session` requirement to the realtime-rooms component so rooms post their entries to the directory. Pass the application's fixed room ids to `createDirectoryClass` only if rooms always exist.
 
-- Select package `ourapps-ae/room-directory` version `0.9.0`.
+- Select package `clodhub/room-directory` version `0.10.0`.
 - Settings to configure:
   - `roomCapacity` (integer; optional; default `9`)
   - `maxConnections` (integer; optional; default `1000`)
@@ -20,4 +20,4 @@ From the component directory:
 - `node --test tests/web.test.ts` (web, required-local; tools: node 26.5)
 - `python3 tests/native.py apple` (apple, platform; tools: python3 3.12, swiftc 6.4)
 - `python3 tests/native.py android` (android, platform; tools: python3 3.12, kotlinc 2.2, java 26.0)
-- `python3 -m aepm review <digest> --store STORE --policy POLICY --trusted --allow-network` checks an archive fetched with `python3 -m aepm fetch ourapps-ae/room-directory@VERSION --store STORE --from https://ourapps.app` and runs its suites.
+- `python3 -m aepm review <digest> --store STORE --policy POLICY --trusted --allow-network` checks an archive fetched with `python3 -m aepm fetch clodhub/room-directory@VERSION --store STORE --from https://clodhub.com` and runs its suites.

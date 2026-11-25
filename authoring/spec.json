@@ -1,6 +1,6 @@
 {
   "name": "room-directory",
-  "version": "0.9.0",
+  "version": "0.10.0",
   "title": "Room directory",
   "description": "Lists open rooms, announces changes to watching screens and lets a person join by code.",
   "facilities": [
@@ -50,11 +50,11 @@
     "web"
   ],
   "tools": {
-    "node": "26.5.0",
-    "python3": "3.12.8",
-    "swiftc": "6.4.2",
-    "kotlinc": "2.2.0",
-    "java": "26.0.1"
+    "node": "26.5",
+    "python3": "3.12",
+    "swiftc": "6.4",
+    "kotlinc": "2.2",
+    "java": "26.0"
   },
   "suites": [
     {
@@ -65,7 +65,7 @@
         "tests/web.test.ts"
       ],
       "tools": {
-        "node": "26.5.0"
+        "node": "26.5"
       },
       "scope": "required-local",
       "fixtures": [
@@ -81,8 +81,8 @@
         "apple"
       ],
       "tools": {
-        "python3": "3.12.8",
-        "swiftc": "6.4.2"
+        "python3": "3.12",
+        "swiftc": "6.4"
       },
       "fixtures": [
         "tests/apple/main.swift"
@@ -97,9 +97,9 @@
         "android"
       ],
       "tools": {
-        "python3": "3.12.8",
-        "kotlinc": "2.2.0",
-        "java": "26.0.1"
+        "java": "26.0",
+        "kotlinc": "2.2",
+        "python3": "3.12"
       },
       "fixtures": [
         "tests/android/Main.kt"
@@ -153,13 +153,13 @@
   "classes": [
     {
       "reference": {
-        "name": "ourapps-ae/room-directory-class",
+        "name": "clodhub/room-directory-class",
         "version": "1.1.0",
-        "digest": "e79fe18442fe0927c23ff6a2ae779af267c58a6fec662a4abe1f542a5547f138"
+        "digest": "be56989b56e4b2f409bdd9227d144cab06af098f4b1c0ca135d2116f58958d65"
       },
       "descriptor": {
         "format": 2,
-        "name": "ourapps-ae/room-directory-class",
+        "name": "clodhub/room-directory-class",
         "version": "1.1.0",
         "title": "Room directory",
         "summary": "The list of rooms with their status and who is in them, kept current",
@@ -220,7 +220,7 @@
           },
           {
             "path": "classes/room-directory-class/room-directory.json",
-            "digest": "742d6bccf102c762527f00b1a3c4d6f7216405dba3d090a898e5ccbb7a4a0092"
+            "digest": "845238916543a87dbf5568c1c62008795c179b6364f249d5dd299d2f962db86d"
           },
           {
             "path": "classes/room-directory-class/runtime.mjs",
@@ -256,9 +256,9 @@
   ],
   "implements": [
     {
-      "name": "ourapps-ae/room-directory-class",
+      "name": "clodhub/room-directory-class",
       "version": "1.1.0",
-      "digest": "e79fe18442fe0927c23ff6a2ae779af267c58a6fec662a4abe1f542a5547f138"
+      "digest": "be56989b56e4b2f409bdd9227d144cab06af098f4b1c0ca135d2116f58958d65"
     }
   ],
   "upstream": [],
@@ -285,10 +285,10 @@
     "owners": [
       "Level N Ltd"
     ],
-    "contact": "https://github.com/ourapps-ae/room-directory/issues",
-    "repository": "https://github.com/ourapps-ae/room-directory",
+    "contact": "https://github.com/clodhub/room-directory/issues",
+    "repository": "https://github.com/clodhub/room-directory",
     "updates": {
-      "source": "https://github.com/ourapps-ae/room-directory/releases",
+      "source": "https://github.com/clodhub/room-directory/releases",
       "strategy": "manual"
     }
   },
