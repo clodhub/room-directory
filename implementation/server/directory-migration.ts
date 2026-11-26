@@ -4,7 +4,7 @@
 import { createHash } from "node:crypto";
 import type { RoomEntry, Rooms } from "./directory-core.ts";
 
-export const FORMAT = "ae/room-directory-state";
+export const FORMAT = "com.clodhub/room-directory-state";
 export const VERSION = "1.0.0";
 export type Check = { counts: boolean; checksums: boolean; sample: string[] };
 
@@ -35,7 +35,7 @@ function entryProblem(id: string, entry: RoomEntry): string | null {
 export function importAll(text: string): Rooms {
   const lines = text.split("\n").filter((line) => line.length > 0).map((line) => JSON.parse(line));
   const header = lines[0];
-  if (!header || header.type !== "header" || header.format !== FORMAT || header.version !== VERSION) throw new Error(`not an ${FORMAT} ${VERSION} export`);
+  if (!header || header.type !== "header" || header.format !== FORMAT || header.version !== VERSION) throw new Error(`not a ${FORMAT} ${VERSION} export`);
   const rooms: Rooms = {};
   for (const line of lines.slice(1)) {
     if (line.type !== "room") throw new Error("unknown line type " + line.type);

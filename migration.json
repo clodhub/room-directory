@@ -4,7 +4,7 @@
     {
       "id": "rooms",
       "schema": {
-        "name": "ae/room-directory-state",
+        "name": "com.clodhub/room-directory-state",
         "version": "1.0.0",
         "file": "interfaces/room-directory-state.schema.json"
       },

@@ -1,4 +1,4 @@
-package ae.directory
+package com.clodhub.directory
 
 // One room as the home list shows it; the application decodes it from the directory's JSON.
 data class RoomInfo(val id: String, val status: String, val playerCount: Int, val names: List<String>, val code: String? = null) {

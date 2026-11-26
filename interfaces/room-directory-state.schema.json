@@ -1,6 +1,6 @@
 {
   "$schema": "https://json-schema.org/draft/2020-12/schema",
-  "title": "ae/room-directory-state",
+  "title": "com.clodhub/room-directory-state",
   "x-version": "1.0.0",
   "description": "What the directory object keeps in its own storage (key \"rooms\" of the object named \"home\") and the ndjson lines used to export and import it. The list is a rebuildable summary: each room posts its entry again when its players or status change.",
   "$defs": {
@@ -56,7 +56,7 @@
           "const": "header"
         },
         "format": {
-          "const": "ae/room-directory-state"
+          "const": "com.clodhub/room-directory-state"
         },
         "version": {
           "const": "1.0.0"

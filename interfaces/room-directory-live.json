@@ -1,7 +1,7 @@
 {
   "asyncapi": "3.1.0",
   "info": {
-    "title": "ae/room-directory",
+    "title": "com.clodhub/room-directory",
     "version": "1.0.0",
     "description": "The Directory object's live list, from the object's side. Text frames. The object answers ping with pong without waking.",
     "license": {

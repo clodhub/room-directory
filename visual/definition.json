@@ -1,17 +1,17 @@
 {
-  "id": "clodhub.room-directory",
+  "id": "com.clodhub.room-directory",
   "name": "Room directory",
   "kind": "component",
   "status": "example",
-  "package": "clodhub/room-directory",
-  "version": "0.10.0",
+  "package": "pkg:clod/com.clodhub/room-directory",
+  "version": "0.11.0",
   "ports": [
     {
       "id": "room-session",
       "name": "Room session",
       "direction": "input",
       "kind": "interface",
-      "type": "ae/room-session",
+      "type": "com.clodhub/room-session",
       "version": "1.0.0",
       "required": true,
       "cardinality": "one"
@@ -21,7 +21,7 @@
       "name": "Room directory",
       "direction": "output",
       "kind": "interface",
-      "type": "ae/room-directory",
+      "type": "com.clodhub/room-directory",
       "version": "1.0.0"
     }
   ],

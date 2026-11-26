@@ -183,7 +183,7 @@ test("migration: tampered, miscounted, duplicate or malformed input is rejected 
   assert.throws(() => importAll(text.replace(`"rooms":${Object.keys(rooms).length}`, `"rooms":${Object.keys(rooms).length + 1}`)), /count mismatch/);
   const rows = text.trimEnd().split("\n");
   assert.throws(() => importAll([...rows, rows[1]].join("\n")), /duplicate room/);
-  assert.throws(() => importAll("{}\n"), /not an ae\/room-directory-state/);
+  assert.throws(() => importAll("{}\n"), /not a com\.clodhub\/room-directory-state/);
   assert.throws(() => importAll(rows[0] + "\n" + JSON.stringify({ type: "other" })), /unknown line type/);
   const bad = { ...rooms[first], names: [1] } as never;
   const crafted = [rows[0], JSON.stringify({ type: "room", id: first, entry: bad, sha256: digest(bad) })].join("\n").replace(/"rooms":\d+/, '"rooms":1');

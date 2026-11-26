@@ -1,6 +1,7 @@
 {
   "name": "room-directory",
-  "version": "0.10.0",
+  "version": "0.11.0",
+  "sourceRevision": "19905b75dbea89fbfd424d67fe26c81aaed0e018",
   "title": "Room directory",
   "description": "Lists open rooms, announces changes to watching screens and lets a person join by code.",
   "facilities": [
@@ -12,7 +13,7 @@
   "provides": [
     {
       "id": "room-directory",
-      "type": "ae/room-directory",
+      "type": "com.clodhub/room-directory",
       "version": "1.0.0",
       "path": "interfaces/room-directory.json"
     }
@@ -20,7 +21,7 @@
   "requires": [
     {
       "id": "room-session",
-      "type": "ae/room-session",
+      "type": "com.clodhub/room-session",
       "version": "1.0.0",
       "path": "interfaces/required-room-session.json"
     }
@@ -153,13 +154,13 @@
   "classes": [
     {
       "reference": {
-        "name": "clodhub/room-directory-class",
+        "name": "pkg:clod/com.clodhub/room-directory-class",
         "version": "1.1.0",
-        "digest": "be56989b56e4b2f409bdd9227d144cab06af098f4b1c0ca135d2116f58958d65"
+        "digest": "cdc42d88ce604cdd24818e5aaf37a0db41483559d34ba4557cfe1caeaa581870"
       },
       "descriptor": {
-        "format": 2,
-        "name": "clodhub/room-directory-class",
+        "format": 3,
+        "name": "pkg:clod/com.clodhub/room-directory-class",
         "version": "1.1.0",
         "title": "Room directory",
         "summary": "The list of rooms with their status and who is in them, kept current",
@@ -167,7 +168,7 @@
         "presentation": "none",
         "provides": [
           {
-            "type": "ae/room-directory",
+            "type": "com.clodhub/room-directory",
             "version": "1.0.0",
             "path": "classes/room-directory-class/room-directory.json",
             "modules": {
@@ -197,7 +198,7 @@
         ],
         "requires": [
           {
-            "type": "ae/room-session",
+            "type": "com.clodhub/room-session",
             "version": "1.0.0"
           }
         ],
@@ -220,11 +221,11 @@
           },
           {
             "path": "classes/room-directory-class/room-directory.json",
-            "digest": "845238916543a87dbf5568c1c62008795c179b6364f249d5dd299d2f962db86d"
+            "digest": "6004fcfb3439bc012128c9e32b2981b5cb8ac9c35e72ca5ffceb7e9a5db8191f"
           },
           {
             "path": "classes/room-directory-class/runtime.mjs",
-            "digest": "7440f3891614c423f74668cb5a2445fea58bbfa4d7c740c8e8a855d1d9300d43"
+            "digest": "1d85f0dae92d5c6c859cd48a4211a933718ae3e168554a2b00806183c4b661f0"
           }
         ],
         "verification": [
@@ -256,9 +257,9 @@
   ],
   "implements": [
     {
-      "name": "clodhub/room-directory-class",
+      "name": "pkg:clod/com.clodhub/room-directory-class",
       "version": "1.1.0",
-      "digest": "be56989b56e4b2f409bdd9227d144cab06af098f4b1c0ca135d2116f58958d65"
+      "digest": "cdc42d88ce604cdd24818e5aaf37a0db41483559d34ba4557cfe1caeaa581870"
     }
   ],
   "upstream": [],

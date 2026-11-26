@@ -1,10 +1,10 @@
-import ae.directory.EntryAction
-import ae.directory.RoomInfo
-import ae.directory.RoomKind
-import ae.directory.describeRoom
-import ae.directory.entryAction
-import ae.directory.findByCode
-import ae.directory.listingChanged
+import com.clodhub.directory.EntryAction
+import com.clodhub.directory.RoomInfo
+import com.clodhub.directory.RoomKind
+import com.clodhub.directory.describeRoom
+import com.clodhub.directory.entryAction
+import com.clodhub.directory.findByCode
+import com.clodhub.directory.listingChanged
 
 // The same cases as tests/fixtures/rooms.json, written out so no JSON library is needed.
 fun main() {
